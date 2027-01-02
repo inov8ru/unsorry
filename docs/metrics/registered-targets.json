@@ -1268,7 +1268,7 @@
           "difficulty": 4,
           "id": "amc12a-2016-p2",
           "run_snippet": "./swarm/run.sh --goal amc12a-2016-p2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -1282,7 +1282,7 @@
           "difficulty": 4,
           "id": "amc12a-2017-p2",
           "run_snippet": "./swarm/run.sh --goal amc12a-2017-p2",
-          "status": "open"
+          "status": "proved"
         },
         {
           "credit": "credited",
@@ -2556,7 +2556,7 @@
       "license": "MIT",
       "mathlib_pin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
       "pass_at": {},
-      "proved": 47,
+      "proved": 49,
       "run_snippet": "./swarm/run.sh --goal minif2f-v1-suite",
       "stats": {
         "best_solve_s": 15,

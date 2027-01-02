@@ -2305,6 +2305,16 @@
         "cumulative_proofs": 4943,
         "proofs": 1,
         "t": "2027-01-02T08:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4944,
+        "proofs": 1,
+        "t": "2027-01-02T14:00:00Z"
+      },
+      {
+        "cumulative_proofs": 4945,
+        "proofs": 1,
+        "t": "2027-01-02T15:00:00Z"
       }
     ],
     "solve": [
@@ -2472,6 +2482,11 @@
         "cumulative_proofs": 4949,
         "proofs": 1,
         "t": "2027-01-01"
+      },
+      {
+        "cumulative_proofs": 4951,
+        "proofs": 2,
+        "t": "2027-01-02"
       }
     ]
   }
