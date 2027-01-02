@@ -1,0 +1,8 @@
+𝔸5.1.lemma.0511434e13ae@2027-01-02
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜0511434e13aeed7d84bdff8d87a197c98e6d1ad6474049045b23b74a8256570e; goal≜amc12a-2016-p2; name≜amc12a_2016_p2}
+⟦Σ:Source⟧{src≜goals/amc12a-2016-p2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜inov8ru; agent≜prover; provider≜hermes; model≜deepseek-v4-flash}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
